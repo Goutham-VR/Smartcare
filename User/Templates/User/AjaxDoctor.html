@@ -1,0 +1,9 @@
+{% for doctor in doctors %}
+<div class="doctor-card">
+    <img src="{{doctor.doctor_photo.url}}" alt="{{doctor.doctor_photo.url}}">
+    <h2>{{doctor.doctor_name}}</h2>
+    <p>Email: {{doctor.doctor_email}}</p>
+    <p>Qualification: {{doctor.doctor_qual}}</p>
+    <a href="{% url 'User:bookdoctor' doctor.id %}" class="book-btn">Book Appointment</a>
+</div>
+{% endfor %}
